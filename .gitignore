@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+FlexNetp1.html
+Untitled-1.html

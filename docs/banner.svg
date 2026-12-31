@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Energy Decision Intelligence">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#101827"/>
+      <stop offset="1" stop-color="#16233a"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F3F6FA"/>
+      <stop offset="0.55" stop-color="#B8F34A"/>
+      <stop offset="1" stop-color="#38D6C3"/>
+      <animate attributeName="x1" values="0;0.12;0" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.9;1" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B8F34A"/>
+      <stop offset="0.5" stop-color="#38D6C3"/>
+      <stop offset="1" stop-color="#72A7FF"/>
+    </linearGradient>
+    <radialGradient id="orbLime" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#B8F34A" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#B8F34A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbTeal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38D6C3" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#38D6C3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbSky" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#72A7FF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#72A7FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#9AAAC0" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <linearGradient id="limeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c9ff5e"/>
+      <stop offset="1" stop-color="#9ad92f"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="300" fill="url(#bg)"/>
+  <rect width="1280" height="300" fill="url(#grid)"/>
+
+  <circle cx="1090" cy="70" r="170" fill="url(#orbTeal)" filter="url(#soft)">
+    <animateTransform attributeName="transform" type="translate" values="0,0; -26,14; 0,0" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="230" cy="250" r="190" fill="url(#orbLime)" filter="url(#soft)">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 28,-16; 0,0" dur="11s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="760" cy="40" r="120" fill="url(#orbSky)" filter="url(#soft)">
+    <animateTransform attributeName="transform" type="translate" values="0,0; -18,22; 0,0" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- lightning mark -->
+  <g transform="translate(72 84)">
+    <rect x="0" y="0" width="72" height="72" rx="20" fill="url(#limeGrad)"/>
+    <circle cx="36" cy="36" r="30" fill="none" stroke="#B8F34A" stroke-opacity="0.55" stroke-width="2">
+      <animate attributeName="r" values="30;52;30" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.55;0;0.55" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M41 12 21 41h12l-4 20 21-30H38l3-19z" fill="#101827"/>
+  </g>
+
+  <text x="166" y="103" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="5" fill="#9AAAC0">EDI · INDEPENDENT CONCEPTUAL PROTOTYPE</text>
+
+  <text x="166" y="158" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="url(#title)">ENERGY DECISION INTELLIGENCE</text>
+
+  <text x="166" y="194" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="500" fill="#9AAAC0">Verified public BP disclosures · clearly labeled synthetic simulations · cited answers · decisions · reports</text>
+
+  <rect x="166" y="216" width="460" height="5" rx="2.5" fill="url(#bar)">
+    <animate attributeName="width" values="360;520;360" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- chips -->
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700">
+    <g transform="translate(166 240)">
+      <rect width="128" height="30" rx="15" fill="#38D6C3" fill-opacity="0.16" stroke="#38D6C3" stroke-opacity="0.55"/>
+      <circle cx="17" cy="15" r="4" fill="#38D6C3">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="29" y="20" fill="#38D6C3">PUBLIC FACT</text>
+    </g>
+    <g transform="translate(306 240)">
+      <rect width="156" height="30" rx="15" fill="#B8F34A" fill-opacity="0.14" stroke="#B8F34A" stroke-opacity="0.55"/>
+      <circle cx="17" cy="15" r="4" fill="#B8F34A">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" begin="0.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="29" y="20" fill="#B8F34A">DEMO DATA</text>
+    </g>
+    <g transform="translate(474 240)">
+      <rect width="176" height="30" rx="15" fill="#F4B860" fill-opacity="0.14" stroke="#F4B860" stroke-opacity="0.55"/>
+      <circle cx="17" cy="15" r="4" fill="#F4B860">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" begin="0.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="29" y="20" fill="#F4B860">HYPOTHETICAL LAB</text>
+    </g>
+  </g>
+
+  <!-- decorative chart -->
+  <g transform="translate(960 200)" opacity="0.9">
+    <rect x="0" y="-52" width="10" height="52" rx="3" fill="#72A7FF" opacity="0.65"/>
+    <rect x="22" y="-84" width="10" height="84" rx="3" fill="#38D6C3" opacity="0.75"/>
+    <rect x="44" y="-66" width="10" height="66" rx="3" fill="#72A7FF" opacity="0.65"/>
+    <rect x="66" y="-118" width="10" height="118" rx="3" fill="#B8F34A"/>
+    <rect x="88" y="-96" width="10" height="96" rx="3" fill="#38D6C3" opacity="0.75"/>
+    <rect x="110" y="-140" width="10" height="140" rx="3" fill="#B8F34A"/>
+    <path d="M5 -58 C 40 -80, 70 -120, 115 -146" fill="none" stroke="#F3F6FA" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 7">
+      <animate attributeName="stroke-dashoffset" values="0;-26" dur="1.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <rect x="0" y="296" width="1280" height="4" fill="url(#bar)"/>
+</svg>
