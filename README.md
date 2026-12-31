@@ -7,7 +7,8 @@
 <p align="center"><b>One workspace where verified public BP disclosures, published strategy targets and clearly labeled synthetic simulations meet — portfolio screening, scenario stress-testing, a hypothetical $1&nbsp;billion decision lab, a cited local analyst, decision governance, reports and guided demos.</b></p>
 
 <p align="center">
-  <a href="#-quick-start"><img src="https://img.shields.io/badge/QUICK_START-RUN_LOCALLY-B8F34A?style=for-the-badge&labelColor=101827" alt="Quick start" /></a>
+  <a href="https://jamilislamov642-cell.github.io/EDI/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_IN_BROWSER-B8F34A?style=for-the-badge&labelColor=101827" alt="Open the live demo" /></a>
+  <a href="#-quick-start"><img src="https://img.shields.io/badge/QUICK_START-RUN_LOCALLY-2EA043?style=for-the-badge&labelColor=101827" alt="Quick start" /></a>
   <a href="#-screenshots"><img src="https://img.shields.io/badge/SCREENSHOTS-17_CAPTURES-72A7FF?style=for-the-badge&labelColor=101827" alt="Screenshots" /></a>
   <a href="#-guided-demos"><img src="https://img.shields.io/badge/GUIDED_DEMOS-3_MIN_+_5_MIN-B59CFF?style=for-the-badge&labelColor=101827" alt="Guided demos" /></a>
   <a href="#-calculation-methodology"><img src="https://img.shields.io/badge/METHODOLOGY-edi--fin--1.0.0-38D6C3?style=for-the-badge&labelColor=101827" alt="Methodology" /></a>
@@ -81,6 +82,9 @@
 ---
 
 ## ⚡ Quick start
+
+> [!TIP]
+> **Hosted demo:** [**jamilislamov642-cell.github.io/EDI**](https://jamilislamov642-cell.github.io/EDI/) — the production build, served by GitHub Pages from the `gh-pages` branch. No install needed. Everything else below is for running it locally or building it yourself.
 
 <details open>
 <summary><b>🟢 Option A — run the production build in 3 commands (≈ 10 seconds)</b></summary>
